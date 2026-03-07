@@ -8,6 +8,27 @@ import Image from "next/image";
 const Projects = () => {
   const projectItems = [
     {
+      title: "Mizan Teck",
+      description:
+        "Designed, Developed and Maintaining Mizan Teck official companies website",
+      link: "https://www.mizanteck.com/",
+      image: "/images/mizanteck.png",
+    },
+    {
+      title: "Mizan Investments",
+      description:
+        "Designed, Developed and Maintaining Mizan Investements official companies website",
+      link: "https://www.mizaninvestments.com/",
+      image: "/images/mizaninvest.png",
+    },
+    {
+      title: "Funding Mole",
+      description:
+        "Designed, Developed and Maintaining Fuding Mole website application for financial assist in USA",
+      link: "https://www.fundingmole.com/",
+      image: "/images/fundingmole.png",
+    },
+    {
       title: "EcoThreads",
       description:
         "A platform connecting second-hand cloth sellers with recycling companies to promote sustainability.",

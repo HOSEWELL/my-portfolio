@@ -67,7 +67,7 @@ const Hero = () => {
         </div>
 
         <a
-          href="/images/Hosewell_Karanja_CV.pdf"
+          href="/images/Hosewell-Karanja_CV.pdf"
           download="Hosewell Karanja CV.pdf"
           className="inline-block bg-blue-700 text-white px-8 py-3 ml-[25%] md:ml-[0%] rounded-lg shadow-lg hover:bg-blue-800 transition duration-300 self-center md:self-start"
         >
